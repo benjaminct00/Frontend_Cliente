@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Historial | DRIPTEES</title>
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+	<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,700,700i|Open+Sans:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+	<div class="app-layout">
+		<aside class="sidebar">
+            <div>
+				<div class="sidebar-header">
+					<h4>DRIPTEES</h4>
+				</div>
+				<nav class="sidebar-nav">
+					<a href="productos.html"><i class="fas fa-tshirt mr-2"></i> Productos</a>
+					<a href="carrito.html"><i class="fas fa-shopping-cart mr-2"></i> Carrito</a>
+					<a href="pedidos.html"><i class="fas fa-boxes mr-2"></i> Pedidos</a>
+					<a href="historial.html" class="active"><i class="fas fa-history mr-2"></i> Historial</a>
+					<a href="perfil.html"><i class="fas fa-user-circle mr-2"></i> Perfil</a>
+				</nav>
+			</div>
+			<div class="sidebar-footer">
+				<a href="index.html"><i class="fas fa-sign-out-alt mr-2"></i> HOME </a>
+			</div>
+		</aside>
+
+		<main class="main-content">
+			<div class="main-card">
+				<h2 class="mb-4">Historial de Compras</h2>
+                
+                <div class="table-responsive">
+                    <table class="table table-hover orders-table">
+                        <thead>
+                            <tr>
+                                <th># Pedido</th>
+                                <th>Fecha Compra</th>
+                                <th>Estado</th>
+                                <th>Total</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#00124</td>
+                                <td>01/12/2025</td>
+                                <td><span class="badge badge-success">Completado</span></td>
+                                <td>$250.00</td>
+                                <td><button class="btn btn-sm btn-outline-primary">Ver Detalle</button></td>
+                            </tr>
+                            <tr>
+                                <td>#00123</td>
+                                <td>25/11/2025</td>
+                                <td><span class="badge badge-danger">Cancelado</span></td>
+                                <td>$120.00</td>
+                                <td><button class="btn btn-sm btn-outline-secondary">Ver Detalle</button></td>
+                            </tr>
+                             <tr>
+                                <td>#00122</td>
+                                <td>15/11/2025</td>
+                                <td><span class="badge badge-success">Completado</span></td>
+                                <td>$80.00</td>
+                                <td><button class="btn btn-sm btn-outline-primary">Ver Detalle</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+			</div>
+		</main>
+	</div>
+	<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+	<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Productos | DRIPTEES</title>
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+	<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,700,700i|Open+Sans:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+	<div class="app-layout">
+		<aside class="sidebar">
+			<div>
+				<div class="sidebar-header">
+					<h4>DRIPTEES</h4>
+				</div>
+				<nav class="sidebar-nav">
+					<a href="productos.html" class="active"><i class="fas fa-tshirt mr-2"></i> Productos</a>
+					<a href="carrito.html"><i class="fas fa-shopping-cart mr-2"></i> Carrito</a>
+					<a href="pedidos.html"><i class="fas fa-boxes mr-2"></i> Pedidos</a>
+					<a href="historial.html"><i class="fas fa-history mr-2"></i> Historial</a>
+					<a href="perfil.html"><i class="fas fa-user-circle mr-2"></i> Perfil</a>
+				</nav>
+			</div>
+			<div class="sidebar-footer">
+				<a href="index.html"><i class="fas fa-sign-out-alt mr-2"></i> HOME </a>
+			</div>
+		</aside>
+
+		<main class="main-content">
+			<div class="main-card">
+				<h2 class="mb-4">Catálogo de Productos</h2>
+
+				<div class="row mb-4">
+					<div class="col-12 col-md-8">
+						<div class="input-group">
+							<input type="text" class="form-control" placeholder="Buscar...">
+							<div class="input-group-append">
+								<button class="btn btn-search" type="button">Buscar</button>
+							</div>
+						</div>
+					</div>
+					<div class="col-12 col-md-4 mt-2 mt-md-0">
+                        <select class="form-control" title="Filtro de productos">
+                            <option>Filtro: Todo</option>
+                            <option>Camisetas</option>
+                            <option>Sudaderas</option>
+                            <option>Accesorios</option>
+                        </select>
+					</div>
+				</div>
+
+				<div class="product-grid">
+					<article class="producto" onclick="window.location.href='producto-detalle.html'">
+						<img src="img/products/piece-01.jpg" class="img-fluid" alt="Producto 1">
+						<div class="product-info">
+							<p>[Nombre Producto]</p>
+                            <small>Marca</small>
+                            <small class="text-success">[Disponible]</small>
+						</div>
+					</article>
+
+					<article class="producto" onclick="window.location.href='producto-detalle.html'">
+						<img src="img/products/piece-02.jpg" class="img-fluid" alt="Producto 2">
+						<div class="product-info">
+							<p>[Nombre Producto]</p>
+                            <small>Marca</small>
+                            <small class="text-danger">[No disponible]</small>
+						</div>
+					</article>
+
+                    <article class="producto" onclick="window.location.href='producto-detalle.html'">
+						<img src="img/products/piece-03.jpg" class="img-fluid" alt="Producto 3">
+						<div class="product-info">
+							<p>[Nombre Producto]</p>
+                            <small>Marca</small>
+                            <small class="text-success">[Disponible]</small>
+						</div>
+					</article>
+                    <article class="producto" onclick="window.location.href='producto-detalle.html'">
+						<img src="img/products/piece-04.jpg" class="img-fluid" alt="Producto 4">
+						<div class="product-info">
+							<p>[Nombre Producto]</p>
+                            <small>Marca</small>
+                            <small class="text-success">[Disponible]</small>
+						</div>
+					</article>
+                    <article class="producto" onclick="window.location.href='producto-detalle.html'">
+						<img src="img/products/piece-01.jpg" class="img-fluid" alt="Producto 5">
+						<div class="product-info">
+							<p>[Nombre Producto]</p>
+                            <small>Marca</small>
+                            <small class="text-success">[Disponible]</small>
+						</div>
+					</article>
+                    <article class="producto" onclick="window.location.href='producto-detalle.html'">
+						<img src="img/products/piece-02.jpg" class="img-fluid" alt="Producto 6">
+						<div class="product-info">
+							<p>[Nombre Producto]</p>
+                            <small>Marca</small>
+                            <small class="text-danger">[No disponible]</small>
+						</div>
+					</article>
+				</div>
+			</div>
+		</main>
+	</div>
+
+	<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+	<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Pedidos | DRIPTEES</title>
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+	<link href="https://fonts.googleapis.com/css?family=Noto+Serif:400,700,700i|Open+Sans:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+	<div class="app-layout">
+		<aside class="sidebar">
+            <div>
+				<div class="sidebar-header">
+					<h4>DRIPTEES</h4>
+				</div>
+				<nav class="sidebar-nav">
+					<a href="productos.html"><i class="fas fa-tshirt mr-2"></i> Productos</a>
+					<a href="carrito.html"><i class="fas fa-shopping-cart mr-2"></i> Carrito</a>
+					<a href="pedidos.html" class="active"><i class="fas fa-boxes mr-2"></i> Pedidos</a>
+					<a href="historial.html"><i class="fas fa-history mr-2"></i> Historial</a>
+					<a href="perfil.html"><i class="fas fa-user-circle mr-2"></i> Perfil</a>
+				</nav>
+			</div>
+			<div class="sidebar-footer">
+				<a href="index.html"><i class="fas fa-sign-out-alt mr-2"></i> HOME </a>
+			</div>
+		</aside>
+
+		<main class="main-content">
+			<div class="main-card">
+                <h2 class="mb-4">Mis Pedidos Activos</h2>
+                
+                <div class="row">
+                    <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                        <h4 class="mb-3">En Proceso y Envío</h4>
+                        <div class="table-responsive">
+                            <table class="table table-hover orders-table">
+                                <thead>
+                                    <tr>
+                                        <th># Pedido</th>
+                                        <th>Fecha</th>
+                                        <th>Estado</th>
+                                        <th>Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#00125</td>
+                                        <td>11/12/2025</td>
+                                        <td><span class="badge badge-warning">En Proceso</span></td>
+                                        <td>$199.99</td>
+                                    </tr>
+                                     <tr>
+                                        <td>#00126</td>
+                                        <td>10/12/2025</td>
+                                        <td><span class="badge badge-info">Enviado</span></td>
+                                        <td>$250.00</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+                        <h4 class="mb-3">Detalle del Pedido Seleccionado</h4>
+                        <div class="p-3 border rounded">
+                            <p><strong>Pedido:</strong> #00125</p>
+                            <p><strong>Estado:</strong> **En Proceso**</p>
+                            <p><strong>Fecha Estimada:</strong> 15/12/2025</p>
+                            <p><strong>Productos:</strong> 2 items</p>
+                            <ul>
+                                <li>Camiseta "Drip 90s" (L) - $99.99</li>
+                                <li>Sudadera Oversize (M) - $100.00</li>
+                            </ul>
+                            <hr>
+                            <p class="h5">**Total:** $199.99</p>
+                            <button class="btn btn-search btn-block mt-3">Rastrear Envío</button>
+                        </div>
+                    </div>
+                </div>
+			</div>
+		</main>
+	</div>
+	<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+	<script src="js/main.js"></script>
+</body>
+</html>
